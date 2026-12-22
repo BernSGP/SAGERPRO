@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:20:18.416026Z",
+  "updated_at": "2026-12-22T00:35:58.373974Z",
   "items": [
     {
       "title": "RELEASE OF MOOE FUNDS – Department of Education - DepEd Bukidnon",
@@ -11,11 +11,11 @@
       "feed_name": "Department of Education"
     },
     {
-      "title": "Tag: National Multistakeholder Consultation on El Niño Impact and Response - University of the Philippines",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXhMMUxlUGl0VEhpZDVrZEJxc2E5a0pIWnZkWlljYXdkSTJxd2NWZ2xuN19QMHdPSG5UcWxfTUtMSlA3MjJ2UGhMclg5czdRQkp2bzhlWHhkbHBod2RiTFlqbHk2NjhuYXBtT3dzVnpwMjVBdF9jWEE4LUpvWXI4RzZibHpsSVl0cUdYY1ZnRVdoSl9SdGhZ?oc=5",
-      "source": "University of the Philippines",
+      "title": "Reigniting the spark: How UPOU alumni give back through E-Guro - UP Alumni Website",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wTk5kYk1xTUdzWG80Sm5nWFBnREJsWTB0V19qYUdCM0xwZzNaci1OY21fRVFkMUFkZVR3Q0RKb19hSk9ZZmtJY0IwUW4zZHJVcHdrV0hqRTEwMGtMQWpEc0oyNy1rc1Yzc1E?oc=5",
+      "source": "UP Alumni Website",
       "category": "Higher Education",
-      "published": "2026-12-21T04:22:15Z",
+      "published": "2026-12-21T04:18:49Z",
       "via": "Google News",
       "feed_name": "University of the Philippines"
     },
@@ -117,15 +117,6 @@
       "published": "2026-12-16T02:54:45Z",
       "via": "Google News",
       "feed_name": "Department of Education"
-    },
-    {
-      "title": "ADNU, Naga City Boost Access to Community Health Services - Ateneo de Naga University",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMmt1LWV0eS1jLXV1aHJ3NzZkbWo5UG5zYWVONVhsYU5teEFCOTZzN0VoQk9yN21ybk9PSldNUmQwbS1tTVBhM0JKTlNjdENuYm5uRFdKZHhQQ2NDYzQzRnBmN2dUa0tTdDFjbXBJLWE2R2RnU3dLWUpOZXBDc0FHbVlXRGZjSzg1WExTNlNyRU42MzFPMFlURUMzaFFVZw?oc=5",
-      "source": "Ateneo de Naga University",
-      "category": "Higher Education",
-      "published": "2026-12-16T02:54:12Z",
-      "via": "Google News",
-      "feed_name": "Ateneo de Naga University"
     },
     {
       "title": "ADNU MAEd ES Students Conduct Stream Water Quality Assessment - Ateneo de Naga University",
@@ -461,11 +452,11 @@
       "feed_name": "Commission on Higher Education"
     },
     {
-      "title": "Year: 2026 - CHEDRO 11 Official Website",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5RWklSWXZ0eG40bTFtNy0wamhtcW9TNmFKVkJYQ2E0T25kYWRsRFRraG5rd1BEN0p1MDFnc1pJaWcxeGdv?oc=5",
+      "title": "CHED RO XI’s Posts - CHEDRO 11 Official Website",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWVBmRk5LZVltZ2F3c3oydEFjMHBCelhuV2lFazY2b2VoeXFiRzJTYnRSOHVaSVY1VW1MVzhIeTJLN05WeVFHQXNJMnlFT3FrQ19aZnh3?oc=5",
       "source": "CHEDRO 11 Official Website",
       "category": "CHED",
-      "published": "2026-01-09T16:37:20Z",
+      "published": "2025-05-28T07:57:12Z",
       "via": "Google News",
       "feed_name": "Commission on Higher Education"
     },
@@ -480,10 +471,11 @@
     }
   ],
   "sources_ok": [
-    "Department of Education",
     "Commission on Higher Education",
     "University of the Philippines",
     "Ateneo de Naga University"
   ],
-  "sources_failed": []
+  "sources_failed": [
+    "Department of Education"
+  ]
 }
