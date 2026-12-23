@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:59:56.850483Z",
+  "updated_at": "2026-12-23T13:48:32.328710Z",
   "items": [
     {
       "title": "Dec. 15, 2026 RM No. 1684, s. 2026 – IMPLEMENTATION AND TRANSITION TO DIGITAL/ ELECTRONIC SUBMISSION OF INCOMING DOCUMENTS, THE USE OF PHILIPPINE NATIONAL PUBLIC KEY INFRASTRUCTURE (PNPKI) DIGITAL CERTIFICATES - DepEd Region VIII",
@@ -326,15 +326,6 @@
       "feed_name": "Ateneo de Naga University"
     },
     {
-      "title": "Junior Emergency Rescue Unit (JERU) Olympics 2026 – Department of Education - DepEd Bukidnon",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXNzZ0dSLVUyRUtLMWlDbUxtT0FvMGxBT0pNc0hoY2VhcEphU1d5Rzd5ZkFfZ0RGYnV4bUdFeUZqZ0RMUVF2U3VYZW5wSTdrU082NXdQdGRTMjc3Ym96a0xUSjNBUG1kMGNaQWE3cWltcHNHSWlQdzJRdkFwWHc3VlBacWlTYTB1V01Qd0pR?oc=5",
-      "source": "DepEd Bukidnon",
-      "category": "DepEd",
-      "published": "2026-12-01T08:00:00Z",
-      "via": "Google News",
-      "feed_name": "Department of Education"
-    },
-    {
       "title": "CHED RO XI Recognizes Davao Region HEIs for Outstanding Performance in November 2026 Customs Brokers Licensure Examination - CHEDRO 11 Official Website",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPd1QzaGgzY1QtR2I1R1VqN0diTXJfZGZ6VHptYzNOQlQ1T3FWM0RRcUVGaEhjN2xpUDlFOXNVRk1KUjJFUk5WVllpRGlyZXl3WWVhaVRWc0UzV2NJZmdNU2dQb1ljTExRNFYxZ3lUZ0x5NzlYWkJ4T0oxZ3pxVGlUTVcwRWNPdmxWdkphRUl5Qm5tdkJfbFVtVjBBYlRUTllwQ0NQaFBGVDh1TWZXTU4tR0NJNjRtYk4xZGlsajA0Sk4xU1NraTVfanZPWFVYUDB2cUlhMklPcnJFbjhWSTFIcHBjRjQ3OGpjZGdpc0JFYXktRERpaUtWMjFBUFQ2RFEySVRHS2l6MnpFdnc?oc=5",
       "source": "CHEDRO 11 Official Website",
@@ -481,10 +472,9 @@
   ],
   "sources_ok": [
     "Department of Education",
+    "Commission on Higher Education",
     "University of the Philippines",
     "Ateneo de Naga University"
   ],
-  "sources_failed": [
-    "Commission on Higher Education"
-  ]
+  "sources_failed": []
 }
