@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:02:18.374160Z",
+  "updated_at": "2026-12-26T21:49:39.468171Z",
   "items": [
     {
       "title": "Fides Cuyugan-Asensio, National Artist: A life devoted to giving Philippine opera its voice - University of the Philippines",
@@ -9,6 +9,15 @@
       "published": "2026-12-22T04:46:41Z",
       "via": "Google News",
       "feed_name": "University of the Philippines"
+    },
+    {
+      "title": "Dec. 15, 2026 OM No. 669, s. 2026 – RESETTING OF THE CONDUCT OF THE YEAR-END PERFORMANCE EVALUATION OF THE CURRICULUM AND LEARNING MANAGEMENT DIVISION - DepEd Region VIII",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVWNfVExYWkhaTms2MDgtbUhLdmgzNTliOVNDbDZmVHZqSjJJbWZob3RVVmM0eEh4Z2NEN3FySnNhajZBRHlUT1RrS0o1Wm4zeF9QVDUxc2U1b1QwVlJsa01rN0FISGtUVnN4VkNERnVNNGRBNGxGY214UElyaXVoTjRYbVdVZTVHV3VNVzlMeG9OZzJsZ2lqY20zdUpSM21EdFc3WTBkVk8zNC1YQk90Z0lwZkZhZFRtQ1RmNklMUHFXcW1LMm5iSHdoR1d1TE5RUHB4UUFVMW5YWURJYWUzMENrRXRYeS15NGM1cktNRjhXbWxueEVGb3duNGlPUUlEOUhVM0dKTGk3Wi1EMHN1blpR?oc=5",
+      "source": "DepEd Region VIII",
+      "category": "DepEd",
+      "published": "2026-12-22T03:18:19Z",
+      "via": "Google News",
+      "feed_name": "Department of Education"
     },
     {
       "title": "Dec. 15, 2026 RM No. 1684, s. 2026 – IMPLEMENTATION AND TRANSITION TO DIGITAL/ ELECTRONIC SUBMISSION OF INCOMING DOCUMENTS, THE USE OF PHILIPPINE NATIONAL PUBLIC KEY INFRASTRUCTURE (PNPKI) DIGITAL CERTIFICATES - DepEd Region VIII",
@@ -83,11 +92,11 @@
       "feed_name": "Department of Education"
     },
     {
-      "title": "Dec. 17, 2026 RM No. 1677, s. 2026 – POSTPONEMENT OF THE TRAINING FOR SCHOOLS DIVISION OFFICES’ INTERNAL QUALITY AUDIT TEAM (IQAT) MEMBERS - DepEd Region VIII",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX2xhRTlhZ3piR05vQUNKRExCRzlNWS1JbHAwWUY1TkhleGZ2UlVpZlk5STMwSUl3UEJKUmJTSmtnbnZxZDhvcDJvYzVLb1N6aUdRZXBPaVdvRElzVXNTWFZJNjRXbnA3NkdQUEJwOG9tZFJjbUpLTEh1RFRUSU95YmNTMnBfbWpOWXVLbnFfbldLYWc0MVFaTmVJOC1zdjYwZi1lWXluMHQ3UVNWVkhId0NkZGNLMk1SZ1MwNi1kaXF0bnA0bXFCTXZRUnNGdlNQaklLblN0T0ZFVENfTnlLaWx0U21IUGxrRG1TWTJrMnpTbFdkN1hpZm0zdzgzUQ?oc=5",
+      "title": "Dec. 17, 2026 RM No. 1675, s. 2026 – NOMINATION OF PARTICIPANTS TO THE TRAINING OF CORE TRAINERS FOR THE ARAL READING AND MATH - DepEd Region VIII",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLWh4dWZYa2wxMm00dnpwM2F5d2hYWmx5dnlTMG5PdUMtMDFnV2M0SEp5UVFVd09JYjhXaW9hU1dvM1M2VFU2OEZRcW52cUJCVHlnRWNqOGVmYWRXVlk5X2tBYmI3bEtyTzY3RGFLNW9wNWNrejJyaUFrbGR5T19OWHg3ZDJmSUxIMWhZMWxadEFqc0t5cTUzQmQ2UWRYaTgyc1NOZWdPLVR0NFBZMk9wcGx2STd2WWRDNzNDNWhaRTFvU3B1bmpGbDZVQ2lFTnM3c2tnRXRTNzdVNFRJWWhlVXcwN2lsZE1vWDNXMGYyMnhtZw?oc=5",
       "source": "DepEd Region VIII",
       "category": "DepEd",
-      "published": "2026-12-18T08:22:26Z",
+      "published": "2026-12-18T08:17:27Z",
       "via": "Google News",
       "feed_name": "Department of Education"
     },
@@ -101,20 +110,11 @@
       "feed_name": "Commission on Higher Education"
     },
     {
-      "title": "DIVISION ADVISORY NO. 157, S. 2026 REITERATION OF DEPED MEMORANDUM NO. 064, S. 2026ANTICIPATORY ACTION, PREPAREDNESS AND PROTECTIVE MEASURES FOR THE 2026- 2027 SUPER EL NINO - Schools Division of City of Baliwag",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxON285MXNraTVWYkI2NXhZTHh2WmJLT1QzY1V6TjFUUUtlRUtEcXJfSXByWnAwRjMxTk1UZkcydldEekZtYnY3RW4xdGx6TEZTRmttdkdPTGdoZERINzRpdjdacE5MREFVakJlT24wRVdnREJ6c1AtbmNNZkVRNkxNX2IwMmlGb3h2Ymp3Q3g5MHdsVkxaZkNzZDg1SU51RUZYUGEtejZtRzIxZ0tzSDFiaFp1Y2w4YUNYMVVmaGt6QnJyU3hCWEdYbjNyTXhmVk9iV2lJQXZPRWlSTURzZ2RzeGdJb1NGbjFUc1Jlem5iV2xQSUg3aVJYN1FlekstWWxvTmdOREZJTHQ5LWhLenNGYzY2c09IUE1JazVnTkpmdlFtNWk3andLNQ?oc=5",
-      "source": "Schools Division of City of Baliwag",
-      "category": "DepEd",
-      "published": "2026-12-18T05:38:57Z",
-      "via": "Google News",
-      "feed_name": "Department of Education"
-    },
-    {
       "title": "ADNU Employees Journey in Faith Through Adab Kan Misyon Pilgrimage - Ateneo de Naga University",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVJwTUJaenZzVlphTXRlRmkzQXFVLWJNMnE4dF9DS3ZEanVLYXhMWEFKOVdmSl80SnFrMUFab3NBM2RZZHNrX21UMVZYZHg0c0tiaXAzcDk2UER6ZVd1N2FESUI5bmUwcUgwczVUUVo5MjFNVU1Zbmd2cmhTZExkWVhvVVM0NGhiRWR4TUZXdEVPaFdvZ3ppUjkzS2YwcktpakZDV1FkQjhMd3c?oc=5",
       "source": "Ateneo de Naga University",
       "category": "Higher Education",
-      "published": "2026-12-18T05:19:09Z",
+      "published": "2026-12-18T08:00:00Z",
       "via": "Google News",
       "feed_name": "Ateneo de Naga University"
     },
@@ -272,6 +272,15 @@
       "feed_name": "University of the Philippines"
     },
     {
+      "title": "UPMerry na Pasko: Luntiang Mundo ang Regalo - University of the Philippines",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPQ3EtYUhScnY1MkZUYmZaclNFV2M3bmZ0YjY5UWdSUk41bWhYOVBJU3VLTWZPUHhHdWdzbEdsd0pORlhSTkhYeS1lZnpKSjZ2RVFHUDB2WW9hTkFaSW96cHJJeXFjQThzTHd4eHFR?oc=5",
+      "source": "University of the Philippines",
+      "category": "Higher Education",
+      "published": "2026-12-10T08:00:00Z",
+      "via": "Google News",
+      "feed_name": "University of the Philippines"
+    },
+    {
       "title": "ADNU MAEd ES Students Conduct Environmental Awareness and Sustainability Service Learning Activity for ALS - Ateneo de Naga University",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTjZnTDZLb094NlhSR3dXZ1dJcllrLWJpR2d2d2tfQTRWT2ZCdXpsem90YUhCM1VtQU9QcmhkUDZUYjJlLWdpMU1LVFpOLWFtZ1ZyVXEwTl9HS0xadHc4LTYyQW9paHQ1ZUNycnZHLU1zZUFLaFcxc201UGQ0ZmFsVE9kSXVHbjJfWTRDNlRBeVpPZGJGbjd2aHJ1bGVyVlBLMkF6TjdmalNCYmtjUVBnOVVRUjRDaE5oNEFMWWRFdGpSMTVnckU5R3ZfdVZZRGMyanRYOHpDN3d3NXFkSS1ydQ?oc=5",
       "source": "Ateneo de Naga University",
@@ -306,15 +315,6 @@
       "published": "2026-12-09T03:05:00Z",
       "via": "Google News",
       "feed_name": "Department of Education"
-    },
-    {
-      "title": "UP OAR’s After Dark: KaDiliman brings UP alumni together - University of the Philippines",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwZ2ZCT3FIX0ZGbXcwR2tBbmVhM0xRdDFsaEVaMHBtTk16ai1HMEFqdXVFNGQyMEF3YkNZLWtFQWoyaXY4MXJ6eHI4MTdKQW1hOGlQMFVQaDB5WUgxSURFM3BMR2FSMHRlOTVUY2lmMmNxN1Q3Rk02dXAzVWR6UQ?oc=5",
-      "source": "University of the Philippines",
-      "category": "Higher Education",
-      "published": "2026-12-07T08:00:00Z",
-      "via": "Google News",
-      "feed_name": "University of the Philippines"
     },
     {
       "title": "ADNU Recognized at DOH Bicol Sandugo Summit - Ateneo de Naga University",
